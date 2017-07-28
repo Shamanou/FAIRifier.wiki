@@ -1,7 +1,3 @@
-
-Instructions
-============
-
 Because the FAIRifier is based on OpenRefine it has all the functionalities of 
 OpenRefine. The main added functionality is to add the FAIRified data as RDF to 
 a data resource (FTP or virtuoso triple store - more to be added later). 
